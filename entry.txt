@@ -1,0 +1,1 @@
+Known issue: USB plugs still require three insertion attempts despite having only two sides.
